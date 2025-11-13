@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RICR LMS - Course Steps</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container my-4 page">
+      <header class="mb-3">
+        <h1 class="h3">Course: Java (Sample)</h1>
+        <p class="text-muted small">
+          Interactive steps with persistent progress and teacher remarks
+        </p>
+      </header>
+
+      <main id="accordionExample" class="accordion">
+        <!-- Steps will be rendered here by JS -->
+      </main>
+
+      <footer class="mt-4 text-muted small">
+        Built demo — progress saved in browser localStorage
+      </footer>
+    </div>
+
+    <!-- Bootstrap Modal (used for video playback) -->
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-md modal-dialog-centered text-center">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Video</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body py-5">
+            <div
+              id="videoWrap"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Notes Modal (student personal notes) -->
+    <div class="modal fade" id="notesModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-md modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Personal Notes</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="mb-2"><strong id="notesLectureTitle"></strong></div>
+            <textarea id="notesTextarea" class="form-control" rows="8" placeholder="Write your personal notes here..."></textarea>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-primary" id="saveNotesBtn">Save</button>
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
